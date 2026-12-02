@@ -11,5 +11,13 @@ cp sourcefile destinationfile
 
 ctrl+l 
 
+rmdir foldername:`
+rm filename
 
+git init . ->installing git in our folder 
+git add . ->send files from working directory to staging area 
+git commit -m "message"   -> staging area files are send to git local repo 
 
+git remote add origin url 
+git remote -v ->used to check the connect between local repo vs remote repo
+git push origin master -> used to send files from local to remote 
