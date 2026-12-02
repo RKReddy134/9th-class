@@ -11,6 +11,5 @@ cp sourcefile destinationfile
 
 ctrl+l 
 
-rmdir foldername
-rm filename
+
 
