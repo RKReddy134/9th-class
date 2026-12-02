@@ -1,0 +1,16 @@
+pwd 
+ls
+cd foldername 
+cd ..
+mkdir folder name 
+ni filename 
+
+code .
+
+cp sourcefile destinationfile 
+
+ctrl+l 
+
+rmdir foldername
+rm filename
+
